@@ -1,0 +1,47 @@
+{
+  "name": "wtf-is-jsx",
+  "version": "1.0.0",
+  "description": "🤯 A practical demonstration of how JSX works under the hood - build your own JSX renderer in ~150 lines!",
+  "main": "dist/index.js",
+  "homepage": "https://github.com/randy/wtf-is-jsx",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/randy/wtf-is-jsx.git"
+  },
+  "bugs": {
+    "url": "https://github.com/randy/wtf-is-jsx/issues"
+  },
+  "scripts": {
+    "build": "babel src --out-dir dist",
+    "dev": "babel src --out-dir dist --watch",
+    "start": "npm run build && echo \"✅ Built! Open src/index.html in your browser\"",
+    "clean": "rm -rf dist",
+    "demo": "npm run build && echo \"🚀 Demo ready! Open src/index.html to see JSX magic\"",
+    "test": "echo \"✨ No tests needed - this is educational code that proves JSX concepts!\""
+  },
+  "keywords": [
+    "jsx", 
+    "javascript", 
+    "virtual-dom", 
+    "babel", 
+    "react", 
+    "frontend", 
+    "tutorial",
+    "educational",
+    "hyperscript",
+    "transpilation"
+  ],
+  "author": {
+    "name": "Randy",
+    "url": "https://github.com/randy"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=12.0.0"
+  },
+  "devDependencies": {
+    "@babel/cli": "^7.28.3",
+    "@babel/core": "^7.28.3",
+    "@babel/plugin-transform-react-jsx": "^7.27.1"
+  }
+}

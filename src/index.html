@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A practical demonstration of how JSX works under the hood - no React required!">
+    <title>🤯 WTF is JSX? | Live Demo</title>
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="WTF is JSX? A Practical Demystification">
+    <meta property="og:description" content="See exactly how JSX works by building your own renderer in ~150 lines of code!">
+    <meta property="og:url" content="https://github.com/randy/wtf-is-jsx">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🤯</text></svg>">
+    
+    <!-- Preload the script for better performance -->
+    <link rel="preload" href="../dist/index.js" as="script">
+</head>
+<body>
+    <!-- Loading state -->
+    <div id="loading" style="
+        position: fixed; 
+        top: 50%; 
+        left: 50%; 
+        transform: translate(-50%, -50%);
+        font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+        color: #666;
+        text-align: center;
+    ">
+        <div style="font-size: 48px; margin-bottom: 20px;">🤯</div>
+        <div>Loading JSX magic...</div>
+        <div style="margin-top: 10px; font-size: 12px; opacity: 0.7;">
+            (Transpiling JSX → Virtual DOM → Real DOM)
+        </div>
+    </div>
+    
+    <script>
+        // Remove loading state when page loads
+        window.addEventListener('load', () => {
+            const loading = document.getElementById('loading');
+            if (loading) loading.remove();
+        });
+    </script>
+    
+    <!-- Our JSX demo -->
+    <script src="../dist/index.js"></script>
+    
+    <!-- Analytics/tracking could go here in a real project -->
+</body>
+</html>
